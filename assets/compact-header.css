@@ -1,0 +1,28 @@
+.header-menu-button{display:none}
+@media(max-width:900px){
+  html{scroll-padding-top:68px}
+  .topbar{z-index:40}
+  .topbar .topbar-inner{position:relative;display:flex;flex-flow:row nowrap;align-items:center;gap:6px;width:min(94%,850px);min-height:60px;padding:8px 0}
+  .topbar .brand{display:grid;place-items:center;flex:none;width:44px;height:44px}
+  .topbar .brand span{display:none}
+  .topbar .topbar-inner nav{display:flex;flex:1 1 auto;flex-flow:row nowrap;align-items:center;justify-content:flex-end;gap:clamp(6px,2vw,14px);font-size:14px}
+  .topbar .topbar-inner nav .display-theme-switch{position:static;inline-size:44px;block-size:44px}
+  .topbar .topbar-inner nav .nav-contact,.topbar .header-menu-button{display:inline-flex;justify-content:center;align-items:center;min-height:44px;padding:0 clamp(10px,3vw,18px);font-size:inherit;font-weight:750;border:1px solid var(--line);border-radius:var(--radius);color:var(--ink)}
+  .topbar .header-menu-button{gap:7px;background:var(--panel)}
+  .topbar .topbar-inner nav .nav-contact{background:var(--portfolio-gold);color:var(--bg);border-color:transparent}
+  .topbar .header-menu-button[aria-expanded=true]{border-color:var(--portfolio-gold);color:var(--portfolio-gold)}
+  .header-menu-button[aria-expanded=false] .menu-cross,.header-menu-button[aria-expanded=true] .menu-bars{display:none}
+  .topbar .header-links{position:absolute;top:calc(100% + 5px);right:0;width:min(100%,340px);max-height:calc(100dvh - 78px);overflow:auto;padding:6px;background:var(--panel);box-shadow:0 12px 36px #0003;border:1px solid var(--line);border-radius:var(--radius)}
+  .topbar .topbar-inner nav .header-links a{display:flex;position:static;transform:none;min-height:48px;gap:10px;padding:8px 14px;font-size:15px;color:var(--ink);outline-offset:-3px}
+  .topbar .header-links a+a{border-top:1px solid var(--line)}
+  .topbar .header-links a:is(:focus-visible,:hover){background:color-mix(in srgb,var(--portfolio-gold) 12%,transparent)}
+  .topbar .header-links a::after{content:'›';margin-left:auto;color:var(--portfolio-gold);font-size:20px}
+  .topbar .topbar-inner nav .service-link svg{display:none}
+  .topbar :is(button,a):focus-visible{outline-offset:1px}
+  [data-theme=daylight] .topbar .header-menu-button{border-radius:100px}
+}
+@media(max-width:360px){
+  .topbar .topbar-inner nav{font-size:13px}
+  .topbar .header-menu-button{padding-inline:8px}
+}
+@media(max-width:300px){.header-menu-button span{position:absolute;clip-path:inset(50%)}}

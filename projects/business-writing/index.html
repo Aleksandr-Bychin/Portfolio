@@ -6,6 +6,18 @@
   <meta name="description" content="Интерактивный курс о деловой переписке. Участники учатся писать письма, из которых сразу понятны цель, просьба и срок.">
   <meta name="theme-color" content="#08080a">
   <title>Деловая переписка — Александр Бычин</title>
+  <link rel="canonical" href="https://aleksandr-bychin.github.io/Portfolio/projects/business-writing/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:url" content="https://aleksandr-bychin.github.io/Portfolio/projects/business-writing/">
+  <meta property="og:title" content="Деловая переписка — Александр Бычин">
+  <meta property="og:description" content="Интерактивный курс о деловой переписке. Участники учатся писать письма, из которых сразу понятны цель, просьба и срок.">
+  <meta property="og:image" content="https://aleksandr-bychin.github.io/Portfolio/assets/media/portfolio-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Александр Бычин — разработчик электронных курсов">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../../assets/fonts/fonts.css">
   <link rel="stylesheet" href="../../assets/styles.css">
@@ -14,15 +26,21 @@
   <script src="../../assets/viewer.js" defer></script>
   <link rel="stylesheet" href="../../assets/display-theme.css">
   <script src="../../assets/display-theme.js"></script>
-</head>
+<link rel="stylesheet" href="../../assets/compact-header.css"><style>
+.case-hero > .case-actions{padding:0 clamp(12px,1.5vw,20px) clamp(14px,1.5vw,20px);max-width:670px}
+.case-actions{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,190px);grid-auto-rows:1fr;align-items:stretch;gap:10px;width:100%;max-width:630px;grid-column:1/-1;margin:0}
+.case-actions .case-action{display:flex;justify-content:center;align-items:center;text-align:center;min-height:48px;padding-inline:8px;color:var(--ink);background:transparent;border:1px solid var(--portfolio-gold,var(--accent))}
+.case-actions .case-action:is(:hover,:focus-visible){background:var(--portfolio-gold,var(--accent));color:var(--bg)}
+@media(max-width:720px){.case-actions{grid-auto-flow:row;grid-template-columns:1fr}}
+</style></head>
 <body>
   <a class="skip" href="#main">К содержанию</a>
   <header class="topbar">
     <div class="shell topbar-inner">
       <a class="brand" href="../../index.html" aria-label="Александр Бычин, главная"><i class="brand-mark"><i class="brand-emblem"><img src="../../assets/icon.svg" width="34" height="34" alt=""></i></i><span>Александр Бычин</span></a>
-      <nav aria-label="Разделы сайта"><button class="display-theme-switch" type="button" aria-label="Светлая тема" aria-pressed="false" data-display-theme-toggle hidden><svg class="theme-sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M19 5l-1.5 1.5m-11 11L5 19"/></svg><svg class="theme-moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13.4A9 9 0 0 1 10.6 3 9 9 0 1 0 21 13.4Z"/></svg></button><a href="../../index.html#home">Главная</a><a href="../../index.html#projects">Проекты</a><a href="../../index.html#about">Обо мне</a><a class="nav-contact" href="../../index.html#contact">Связаться</a></nav>
+      <nav aria-label="Разделы сайта"><button class="display-theme-switch" type="button" aria-label="Светлая тема" aria-pressed="false" data-display-theme-toggle hidden><svg class="theme-sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M19 5l-1.5 1.5m-11 11L5 19"/></svg><svg class="theme-moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13.4A9 9 0 0 1 10.6 3 9 9 0 1 0 21 13.4Z"/></svg></button><a href="../../index.html#home">Главная</a><a href="../../index.html#projects">Проекты</a><a href="../../index.html#about">Обо мне</a><a class="nav-contact" href="../../index.html#contact">Связаться</a><a class="service-link" href="../../index.html#services">Презентации</a></nav>
     </div>
-  </header>
+  </header><script src="../../assets/compact-header.js"></script>
   <main class="case shell" id="main">
     <a class="back-link" href="../../index.html#projects"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M19 12H5m7 7-7-7 7-7"/></svg> Все проекты</a>
     <section class="project case-hero" aria-labelledby="case-title">
@@ -35,8 +53,9 @@
         <p class="case-format">Интерактивный курс</p>
         <h1 id="case-title">Деловая переписка</h1>
         <p class="case-lead">Интерактивный курс о деловой переписке. Участники учатся писать письма, из которых сразу понятны цель, просьба и срок.</p>
-        <div class="case-actions"><a class="button button-light" href="#slides">Смотреть слайды <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></a></div>
+
       </div>
+    <div class="case-actions"><a class="button case-action" href="#slides">Смотреть слайды </a><a class="button case-action discuss-case" href="../../index.html#contact">Обсудить похожий курс</a></div>
     </section>
     <dl class="case-context">
       <dt>Для кого</dt>
