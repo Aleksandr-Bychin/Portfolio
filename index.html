@@ -1,7 +1,8 @@
 <!doctype html>
-<html lang="ru">
+<html lang="ru" data-theme="gold">
 <head>
   <meta charset="utf-8">
+  <meta name="color-scheme" content="dark">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Портфолио Александра Бычина. 60+ курсов для корпоративного обучения, продаж и сервиса. Примеры работ, калькулятор стоимости презентаций и контакты.">
   <link rel="canonical" href="https://aleksandr-bychin.github.io/Portfolio/">
@@ -1768,148 +1769,14 @@ h2{font-size:clamp(43px,6vw,75px)}
 }
 </style>
 <style>
-.display-theme-switch {
-  display:inline-grid;
-  place-items:center;
-  flex:none;
-  inline-size:42px;
-  block-size:44px;
-  padding:0;
-  border:1px solid var(--line);
-  border-radius:var(--radius);
-  color:var(--accent);
-  background:var(--panel);
-  cursor:pointer;
-}
-.display-theme-switch:hover { border-color:var(--accent); }
-.display-theme-switch svg { width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round; }
-.display-theme-switch .theme-moon-icon,
-[data-theme="daylight"] .display-theme-switch .theme-sun-icon { display:none; }
-[data-theme="daylight"] .display-theme-switch .theme-moon-icon { display:block; }
-:root[data-theme="daylight"] {
-  color-scheme:light;
-  --radius:24px;
-  --bg:#faf7f0;
-  --panel:#fffdf8;
-  --ink:#261e17;
-  --muted:#5f5143;
-  --quiet:#776454;
-  --accent:#82501e;
-  --line:#dac8b1;
-  --portfolio-gold:#82501e;
-  --outline-hover:#f0e5d5;
-  --gold-highlight:#966733;
-  --gold-highlight-bg:#f3e8d7;
-}
-[data-theme="daylight"] :is(#cosmos,.home-hero-orbit,.cosmos-egg,.hero-glow) { display:none; }
-[data-theme="daylight"] :is(.project,.format-card,.process-card,.orbit-frame,.contact,.portfolio-home.cosmos-ready .contact) {
-  background:var(--panel);
-}
-[data-theme="daylight"] .orbit-frame {
-  --frame-edge:#bea480;
-  --frame-inner:var(--line);
-  box-shadow:none;
-}
-[data-theme="daylight"] .orbit-frame::before,
-[data-theme="daylight"] .orbit-frame::after { content:none; }
-[data-theme="daylight"] .home-hero {
-  --hero-edge:#b88c59;
-  --folder-accent:#b88c59;
-}
-:root[data-theme="daylight"] .home-hero .home-hero-cta { background:#ead2a9;color:var(--ink); }
-:root[data-theme="daylight"] .home-hero .home-hero-cta:hover { background:#ddbc86; }
-[data-theme="daylight"] .home-hero-case,
-[data-theme="daylight"] .home-hero-case::before { background:#e5d2b8; }
-[data-theme="daylight"] .home-hero-case::after {
-  background:linear-gradient(145deg,#f2e5d3e8,#dfc8a8f5);
-}
-[data-theme="daylight"] .button-light { background:var(--accent);color:#fff; }
-[data-theme="daylight"] .button-light:hover { background:#613917; }
-[data-theme="daylight"] .button-outline:hover { background:var(--outline-hover); }
-[data-theme="daylight"] :is(.process-controls,.project-controls,.project-filters) .button { text-shadow:none; }
-[data-theme="daylight"] :is(.viewer-controls button,.viewer-controls select) { background:var(--panel);color:var(--ink); }
-[data-theme="daylight"] .viewer-controls button:hover:not(:disabled) { background:var(--outline-hover); }
-[data-theme="daylight"] .quiz-field-error:not(:empty) { color:#9b2435; }
-[data-theme="daylight"] .quiz-form input[aria-invalid="true"] { border-color:#9b2435; }
-
-:root:not([data-theme="daylight"]) .home-hero-avatar {
+.home-hero-avatar {
   border-radius:var(--radius);
 }
-[data-theme="daylight"] :is(.button,.nav-contact,.display-theme-switch,.viewer-controls button,.viewer-controls select) {
-  --radius:999px;
-  border-radius:999px;
-}
-[data-theme="daylight"] :is(.orbit-frame,.contact-card,.cosmos-promo) {
-  border-radius:var(--radius);
-}
-
-.home-hero-avatar{background:center/cover no-repeat url("assets/media/portrait-gold.webp")}
-:root[data-theme="daylight"] .home-hero-avatar {
-  border-color:transparent;
-  background:#eee7da center/cover no-repeat url("assets/media/portrait-day.webp");
-}
-:root[data-theme="daylight"] .brand-emblem img {
-  content:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPGNpcmNsZSBjeD0iMzIiIGN5PSIzMiIgcj0iMzIiIGZpbGw9IiNlZWU2ZDgiLz4KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0IDQpIHNjYWxlKC44NzUpIj4KICA8cGF0aCBkPSJNMTQgMzBDNSAzOCAzIDQ2IDcgNTBjNSA1IDE3IDMgMzAtM00zMCAxN2MxMi02IDI0LTcgMjktMiA0IDQgMiAxMC0zIDE2IiBmaWxsPSJub25lIiBzdHJva2U9IiM4MjUwMWUiIHN0cm9rZS13aWR0aD0iMS45IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8Y2lyY2xlIGN4PSI1NCIgY3k9IjEyLjUiIHI9IjIuOCIgZmlsbD0iIzgyNTAxZSIvPgogIDxwYXRoIGQ9Ik0xMCA0NGwxMC0yNGg2bDEwIDI0aC03bC0yLTVoLTlsLTIgNXptMTAtMTBoNWwtMi41LTd6TTM0IDIwaDE4djVINDB2NWg1YzUuNSAwIDguNSAyLjUgOC41IDdTNTAuNSA0NCA0NSA0NEgzNHptNiAxNXY0aDVjMiAwIDMtLjcgMy0ycy0xLTItMy0yeiIgZmlsbD0iIzgyNTAxZSIgZmlsbC1ydWxlPSJldmVub2RkIi8+CiAgPC9nPgo8L3N2Zz4K");
-  border-radius:50%;
-  border:0;
-}
-@media (prefers-reduced-motion: no-preference) {
-  :root[data-theme="daylight"] .brand-emblem::before {
-    background-image:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPGNpcmNsZSBjeD0iMzIiIGN5PSIzMiIgcj0iMzIiIGZpbGw9IiNlZWU2ZDgiLz4KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0IDQpIHNjYWxlKC44NzUpIj4KICA8cGF0aCBkPSJNMTQgMzBDNSAzOCAzIDQ2IDcgNTBjNSA1IDE3IDMgMzAtM00zMCAxN2MxMi02IDI0LTcgMjktMiA0IDQgMiAxMC0zIDE2IiBmaWxsPSJub25lIiBzdHJva2U9IiM4MjUwMWUiIHN0cm9rZS13aWR0aD0iMS45IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8Y2lyY2xlIGN4PSI1NCIgY3k9IjEyLjUiIHI9IjIuOCIgZmlsbD0iIzgyNTAxZSIvPgogIDxwYXRoIGQ9Ik0xMCA0NGwxMC0yNGg2bDEwIDI0aC03bC0yLTVoLTlsLTIgNXptMTAtMTBoNWwtMi41LTd6TTM0IDIwaDE4djVINDB2NWg1YzUuNSAwIDguNSAyLjUgOC41IDdTNTAuNSA0NCA0NSA0NEgzNHptNiAxNXY0aDVjMiAwIDMtLjcgMy0ycy0xLTItMy0yeiIgZmlsbD0iIzgyNTAxZSIgZmlsbC1ydWxlPSJldmVub2RkIi8+CiAgPC9nPgo8L3N2Zz4K");
-    border-radius:50%;
-    box-shadow:none;
-  }
-  :root[data-theme="daylight"] .brand-emblem::after {
-    left:80.08%;
-    top:23.34%;
-    background:#b66d27;
-  }
-}
-:root[data-theme="daylight"] .contact-card {
-  --radius:44px;
-  border-radius:var(--radius);
-}
-:root[data-theme="daylight"] #offline-case { background:var(--bg)!important; }
 @media (max-width:420px) {
   .topbar nav { gap:clamp(4px,1.7vw,8px);font-size:11px; }
   .topbar .nav-contact { padding-inline:6px; }
-  .display-theme-switch { inline-size:34px; }
-  .display-theme-switch svg { width:17px;height:17px; }
 }
-</style><script>
-(() => {
-  const key = 'portfolio-2-display-theme';
-  const root = document.documentElement;
-  let host = window;
-  try {
-    if (parent !== window && parent.document.getElementById('offline-case')) host = parent;
-  } catch {}
-  let theme = host.document.documentElement.dataset.theme || 'gold';
-  try {
-    const saved = host.localStorage.getItem(key);
-    if (host === window && (saved === 'daylight' || saved === 'gold')) theme = saved;
-  } catch {}
-  root.dataset.theme = theme;
-  function apply(next) {
-    theme = next;
-    root.dataset.theme = next;
-    document.querySelector('[data-display-theme-toggle]')?.setAttribute('aria-pressed', String(next === 'daylight'));
-    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', next === 'daylight' ? '#faf7f0' : '#08080a');
-  }
-  window.addEventListener('portfolio-display-theme', event => apply(event.detail));
-  document.addEventListener('DOMContentLoaded', () => {
-    const toggle = document.querySelector('[data-display-theme-toggle]');
-    apply(theme);
-    toggle.hidden = false;
-    toggle.addEventListener('click', () => {
-      const next = theme === 'daylight' ? 'gold' : 'daylight';
-      apply(next);
-      try { host.localStorage.setItem(key, next); } catch {}
-      if (host !== window) host.dispatchEvent(new host.CustomEvent('portfolio-display-theme', { detail: next }));
-    });
-  });
-})();
-</script><style>
+</style><style>
 
 .orbital-line {position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
 .orbital-sun {
@@ -2232,7 +2099,7 @@ body .home-hero .orbit-feature .home-hero-case-action {display:none}
   <header class="topbar">
     <div class="shell topbar-inner">
       <a class="brand" href="#home" aria-label="Александр Бычин, главная"><i class="brand-mark"><i class="brand-emblem"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTIiIGZpbGw9IiMxMTExMTUiLz4KICA8cGF0aCBkPSJNMTQgMzBDNSAzOCAzIDQ2IDcgNTBjNSA1IDE3IDMgMzAtM00zMCAxN2MxMi02IDI0LTcgMjktMiA0IDQgMiAxMC0zIDE2IiBmaWxsPSJub25lIiBzdHJva2U9IiNFREM0NzgiIHN0cm9rZS13aWR0aD0iMS45IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8Y2lyY2xlIGN4PSI1NCIgY3k9IjEyLjUiIHI9IjIuOCIgZmlsbD0iI0VEQzQ3OCIvPgogIDxwYXRoIGQ9Ik0xMCA0NGwxMC0yNGg2bDEwIDI0aC03bC0yLTVoLTlsLTIgNXptMTAtMTBoNWwtMi41LTd6TTM0IDIwaDE4djVINDB2NWg1YzUuNSAwIDguNSAyLjUgOC41IDdTNTAuNSA0NCA0NSA0NEgzNHptNiAxNXY0aDVjMiAwIDMtLjcgMy0ycy0xLTItMy0yeiIgZmlsbD0iI0VEQzQ3OCIgZmlsbC1ydWxlPSJldmVub2RkIi8+Cjwvc3ZnPgo=" width="34" height="34" alt=""></i></i><span>Александр Бычин</span></a>
-      <nav aria-label="Разделы сайта"><button class="display-theme-switch" type="button" aria-label="Светлая тема" aria-pressed="false" data-display-theme-toggle hidden><svg class="theme-sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M19 5l-1.5 1.5m-11 11L5 19"/></svg><svg class="theme-moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13.4A9 9 0 0 1 10.6 3 9 9 0 1 0 21 13.4Z"/></svg></button><a href="#home">Главная</a><a href="#projects">Проекты</a><a href="#about">Обо мне</a><a class="nav-contact" href="#contact">Связаться</a><a class="service-link" href="#services"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="3"/><path d="M8 7h8M8 12h1m3 0h1m3 0h.1M8 17h1m3 0h1m3 0h.1"/></svg>Презентации</a></nav>
+      <nav aria-label="Разделы сайта"><a href="#home">Главная</a><a href="#projects">Проекты</a><a href="#about">Обо мне</a><a class="nav-contact" href="#contact">Связаться</a><a class="service-link" href="#services"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="3"/><path d="M8 7h8M8 12h1m3 0h1m3 0h.1M8 17h1m3 0h1m3 0h.1"/></svg>Презентации</a></nav>
     </div>
   </header>
 <script src="assets/compact-header.js"></script>

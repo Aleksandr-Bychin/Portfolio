@@ -6,7 +6,6 @@
   .topbar .brand{display:grid;place-items:center;flex:none;width:44px;height:44px}
   .topbar .brand span{display:none}
   .topbar .topbar-inner nav{display:flex;flex:1 1 auto;flex-flow:row nowrap;align-items:center;justify-content:flex-end;gap:clamp(6px,2vw,14px);font-size:14px}
-  .topbar .topbar-inner nav .display-theme-switch{position:static;inline-size:44px;block-size:44px}
   .topbar .topbar-inner nav .nav-contact,.topbar .header-menu-button{display:inline-flex;justify-content:center;align-items:center;min-height:44px;padding:0 clamp(10px,3vw,18px);font-size:inherit;font-weight:750;border:1px solid var(--line);border-radius:var(--radius);color:var(--ink)}
   .topbar .header-menu-button{gap:7px;background:var(--panel)}
   .topbar .topbar-inner nav .nav-contact{background:var(--portfolio-gold);color:var(--bg);border-color:transparent}
@@ -19,7 +18,6 @@
   .topbar .header-links a::after{content:'›';margin-left:auto;color:var(--portfolio-gold);font-size:20px}
   .topbar .topbar-inner nav .service-link svg{display:none}
   .topbar :is(button,a):focus-visible{outline-offset:1px}
-  [data-theme=daylight] .topbar .header-menu-button{border-radius:100px}
 }
 @media(max-width:360px){
   .topbar .topbar-inner nav{font-size:13px}
